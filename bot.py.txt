@@ -1,0 +1,13 @@
+
+from telegram.ext import ApplicationBuilder, CommandHandler
+
+async def start(update, context):
+    await update.message.reply_text("Bot está funcionando!")
+
+def main():
+    application = ApplicationBuilder().token("8476541206:AAHmrpz9FAqmAIx_Avb8eyk9xSmD4j-3HB0").build()
+    application.add_handler(CommandHandler("start", start))
+    application.run_polling()
+
+if __name__ == "__main__":
+    main()
